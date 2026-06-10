@@ -1,0 +1,16 @@
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\service\RegistrationService.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\controller\GlobalExceptionHandler.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\model\ActivityDto.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\RegistrationApplication.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\service\AuthService.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\controller\RegisterController.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\model\RegisterRequest.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\controller\AuthController.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\repository\UserRepository.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\service\ActivityService.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\model\LoginRequest.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\repository\ActivityRepository.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\controller\ActivityController.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\model\ApiResponse.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\repository\RegistrationRepository.java
+D:\qinglijb\第12章 部署测试基础设施实验\jmeter_java_signup_pack\online-registration-system\src\main\java\com\example\registration\model\ActivityCreateRequest.java
